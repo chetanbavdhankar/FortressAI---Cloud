@@ -1,0 +1,31 @@
+A privacy-first AI chat client for cloud-based LLMs with local-only storage.
+Full Description
+FortressAI - Cloud is a powerful, privacy-centric chat client that puts the world's most advanced AI models at your fingertips while ensuring your data never leaves your device.
+Unlike traditional AI apps, FortressAI acts as a secure gateway. By bringing your own API keys, you gain full control over your intelligence sources and your data privacy.
+KEY FEATURES:
+•
+Multi-Model Support: Seamlessly switch between industry-leading models including OpenAI (GPT-4), Google Gemini, and Anthropic (Claude).
+•
+Privacy First: Your chat history, settings, and API keys are stored locally on your device. We have no servers, no tracking, and no data harvesting.
+•
+Secure Storage: API keys are protected using industry-standard encryption, and your chat database is private to the application.
+•
+Custom Personas: Tailor your experience with specialized assistant personas. Whether you need a coding expert, a creative writer, or a concise advisor, FortressAI adapts to your needs.
+•
+Granular Control: Fine-tune the AI’s behavior with advanced settings. Adjust Temperature for creativity, manage Context Windows for memory, and set Fixed Seeds for repeatable results.
+•
+Local & Cloud Flexibility: Support for both high-performance cloud models and local execution (on supported devices), giving you the best of both worlds.
+•
+Clean, Modern UI: A distraction-free Material 3 interface with full Dark Mode support and haptic feedback for a premium tactile experience.
+WHY CHOOSE FORTRESSAI?
+Most AI platforms store your conversations on their servers for "training." FortressAI breaks that cycle. By using your own API keys, you pay only for what you use directly to the providers, and your conversations remain your business.
+Empower your productivity without compromising your privacy.
+Technical Highlights (Optional for "What's New" or "Technical Info")
+•
+Built with Jetpack Compose for a fluid, native Android experience.
+•
+Local data management using Room Database and DataStore.
+•
+Secure key management via Android Keystore system.
+•
+Zero telemetry or third-party analytics.
